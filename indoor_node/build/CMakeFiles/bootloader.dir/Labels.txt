@@ -1,0 +1,13 @@
+# Target labels
+ bootloader
+# Source files and their labels
+C:/Do_an_1/code/indoor_node/build/CMakeFiles/bootloader
+C:/Do_an_1/code/indoor_node/build/CMakeFiles/bootloader.rule
+C:/Do_an_1/code/indoor_node/build/CMakeFiles/bootloader-complete.rule
+C:/Do_an_1/code/indoor_node/build/bootloader-prefix/src/bootloader-stamp/bootloader-build.rule
+C:/Do_an_1/code/indoor_node/build/bootloader-prefix/src/bootloader-stamp/bootloader-configure.rule
+C:/Do_an_1/code/indoor_node/build/bootloader-prefix/src/bootloader-stamp/bootloader-download.rule
+C:/Do_an_1/code/indoor_node/build/bootloader-prefix/src/bootloader-stamp/bootloader-install.rule
+C:/Do_an_1/code/indoor_node/build/bootloader-prefix/src/bootloader-stamp/bootloader-mkdir.rule
+C:/Do_an_1/code/indoor_node/build/bootloader-prefix/src/bootloader-stamp/bootloader-patch.rule
+C:/Do_an_1/code/indoor_node/build/bootloader-prefix/src/bootloader-stamp/bootloader-update.rule
